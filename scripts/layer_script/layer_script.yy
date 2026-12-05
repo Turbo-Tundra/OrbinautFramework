@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"layer_script",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"layer_script",
+  "parent":{
+    "name":"Layers",
+    "path":"folders/Functions/Layers.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
