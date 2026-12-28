@@ -123,8 +123,7 @@ if fade_direction != FADE_DIRECTION.NONE
 {
 	if ++fade_frequency_timer >= fade_frequency_target
 	{
-		fade_timer = fade_direction == FADE_DIRECTION.IN ? min(fade_timer + fade_step, FADE_TIMER_MAX) 
-														 : max(0, fade_timer - fade_step);
+		fade_timer = fade_direction == FADE_DIRECTION.IN ? min(fade_timer + fade_step, FADE_TIMER_MAX) : max(0, fade_timer - fade_step);
 		fade_frequency_timer = 0;
 		
 		// Once reached target timer value, change fade_state on the next frame

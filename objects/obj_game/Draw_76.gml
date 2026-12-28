@@ -6,9 +6,9 @@ if room == rm_startup
 
 var _timer;
 
-if fade_type == FADE_TYPE.DULL_ORDER || fade_type == FADE_TYPE.DULL_SYNC || fade_type == FADE_TYPE.FLASH_ORDER || fade_type == FADE_TYPE.FLASH_SYNC
+if fade_type == FADE_TYPE.DULL_SYNC || fade_type == FADE_TYPE.DULL_LINEAR || fade_type == FADE_TYPE.FLASH_SYNC || fade_type == FADE_TYPE.FLASH_LINEAR
 {
-	_timer = round(fade_timer / 3);
+	_timer = round(fade_timer / FADE_CHANNELS);
 }
 else
 {

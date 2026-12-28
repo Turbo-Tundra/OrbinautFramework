@@ -176,14 +176,14 @@ enum FADE_STATE
 
 enum FADE_TYPE
 {
-    BLACK_ORDER = 0,
-	BLACK_SYNC = 1, 
-	DULL_ORDER = 2, 
-	DULL_SYNC = 3, 
-	WHITE_ORDER = 4,
-	WHITE_SYNC = 5, 
-	FLASH_ORDER = 6, 
-	FLASH_SYNC = 7,
+    BLACK_DEFAULT = 0,
+	BLACK_REVERSE = 1, 
+	DULL_SYNC = 2, 
+	DULL_LINEAR = 3,
+	WHITE_DEFAULT = 4,
+	WHITE_REVERSE = 5, 
+	FLASH_SYNC = 6, 
+	FLASH_LINEAR = 7,
 	NONE = -1
 }
 
@@ -192,8 +192,10 @@ enum FADE_DIRECTION
     IN, OUT, NONE
 }
 
-#macro FADE_TIMER_MAX 765		// 255 * 3
-#macro FADE_STEP 36.4285714285	// 255 / 7
+#macro FADE_CHANNELS 3
+#macro FADE_MAX_STEPS_PER_CHANNEL 7
+#macro FADE_STEP (255 / FADE_MAX_STEPS_PER_CHANNEL)
+#macro FADE_TIMER_MAX (255 * FADE_CHANNELS)
 
 fade_effect = fx_create("_filter_layer_rgb_fade");
 fade_timer = FADE_TIMER_MAX;
